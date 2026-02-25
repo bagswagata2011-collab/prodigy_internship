@@ -1,11 +1,5 @@
 # Prodigy_Internship
-# Prodigy internship in Cyber Security
-
-# 🔐 Caesar Cipher Encryption & Decryption Tool
-
-A simple Python program that implements the **Caesar Cipher Algorithm** to encrypt and decrypt messages.
-
-> ✨ “Security is not a product, but a process.” – Bruce Schneier  
+  
 
 ---
 # 🛡️ PRODIGY CYBER SECURITY INTERNSHIP ~ TASK-01  
