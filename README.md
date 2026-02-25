@@ -1,4 +1,4 @@
-# prodigy_internship
+# Prodigy_Internship
 # Prodigy internship in Cyber Security
 
 # 🔐 Caesar Cipher Encryption & Decryption Tool
