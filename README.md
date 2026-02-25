@@ -8,7 +8,7 @@ A simple Python program that implements the **Caesar Cipher Algorithm** to encry
 > ✨ “Security is not a product, but a process.” – Bruce Schneier  
 
 ---
-# 🛡️ PRODIGY_CS_01  
+# 🛡️ PRODIGY CYBER SECURITY INTERNSHIP ~ TASK-01  
 ## 🔐 Caesar Cipher – Python Implementation
 
 📚 **Internship Track:** Cybersecurity  
