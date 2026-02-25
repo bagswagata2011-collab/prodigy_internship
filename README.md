@@ -8,6 +8,85 @@ A simple Python program that implements the **Caesar Cipher Algorithm** to encry
 > ✨ “Security is not a product, but a process.” – Bruce Schneier  
 
 ---
+# 🛡️ PRODIGY_CS_01  
+## 🔐 Caesar Cipher – Python Implementation
+
+📚 **Internship Track:** Cybersecurity  
+🧠 **Task Title:** 🔐 Caesar Cipher Encryption & Decryption Tool 
+🆔 **Task ID:** 01  
+
+---
+
+## 📖 About the Project
+
+The **Caesar Cipher** is one of the earliest known encryption techniques in classical cryptography.  
+It works by shifting each letter in a message by a fixed number of positions in the alphabet.
+
+This project demonstrates how encryption and decryption work using Python and ASCII value manipulation.
+
+> 🔎 "Understanding basic cryptography builds the foundation for advanced cybersecurity."
+
+---
+
+## 🧩 What is Caesar Cipher?
+
+Caesar Cipher is a **substitution cipher** where:
+
+- Each letter is replaced by another letter  
+- The replacement is based on a fixed shift value  
+- The alphabet wraps around after 'Z'  
+
+### ✏️ Example
+
+Message: `HELLO`  
+Shift: `3`  
+
+Encrypted: `KHOOR`
+
+---
+
+## 🎯 Objective
+
+- 🔐 Understand basic encryption techniques  
+- 🔓 Implement both encryption and decryption  
+- 🔢 Learn ASCII value handling in Python  
+- 💻 Strengthen logical thinking and coding skills  
+
+---
+
+## ⚙️ How the Program Works
+
+1️⃣ User selects Encrypt or Decrypt  
+2️⃣ User enters a message  
+3️⃣ User provides a shift value  
+4️⃣ Program processes each character:
+   - ✔️ Shifts alphabet letters
+   - ✔️ Maintains uppercase and lowercase
+   - ✔️ Keeps spaces and symbols unchanged  
+5️⃣ Final result is displayed  
+
+---
+
+## 🛠️ Technologies Used
+
+- 🐍 Python 3  
+- ASCII value functions (`ord()` and `chr()`)  
+- String methods (`isalpha()`, `isupper()`)  
+
+---
+
+## ✨ Key Features
+
+✔️ Command Line Interface  
+✔️ Custom shift value  
+✔️ Case-sensitive encryption  
+✔️ Supports large shift numbers  
+✔️ Preserves special characters  
+
+---
+
+## 🖥️ Sample Output
+
 
 ## 📌 Project Overview
 
@@ -22,33 +101,5 @@ It allows users to:
 
 ---
 
-## 🛠️ Technologies Used
 
-- 🐍 Python 3
-- Built-in string methods
-- ASCII value manipulation (`ord()` and `chr()` functions)
-
----
-
-## ⚙️ How It Works
-
-The Caesar Cipher shifts each alphabet letter by a fixed number (called a **shift value**) in the alphabet.
-
-### 🔁 Encryption Formula:
-(char_position + shift) % 26
-
-### 🔄 Decryption Formula:
-(char_position - shift) % 26
-
-The program:
-- Normalizes shift value using `shift % 26`
-- Detects uppercase and lowercase letters
-- Leaves non-alphabet characters unchanged
-
----
-
-## ▶️ How to Run the Program
-
-1️⃣ Make sure Python is installed on your system.  
-2️⃣ Copy the code into a file named:
 
